@@ -1,0 +1,9 @@
+[
+  ["BRA Balochistan Services Tax", 15.0, 15.0, "Sales"],
+  ["FBR Federal Sales Tax (GST)", 18.0, 18.0, "Sales"],
+  ["FBR Sec 153 - Goods Supply", 5.0, 10.0, "WHT"],
+  ["FBR Sec 153 - Manufacturing", 4.5, 9.0, "WHT"],
+  ["FBR Sec 153 - Transport", 4.0, 8.0, "WHT"],
+  ["FBR Sec 153 - General Services", 9.0, 18.0, "WHT"],
+  ["FBR Sec 153 - Contractors", 7.5, 15.0, "WHT"]
+]
