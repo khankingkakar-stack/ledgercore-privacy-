@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LedgerCore Enterprise ERP</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #1a202c; background: #f7fafc; margin: 0; padding: 24px 16px; }
+    .container { max-width: 820px; margin: 0 auto; background: #ffffff; padding: 36px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.06); border-top: 5px solid #d69e2e; }
+    h1 { color: #1a202c; font-size: 26px; margin-top: 0; }
+    h2 { color: #2d3748; font-size: 18px; margin-top: 28px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    p, li { color: #4a5568; font-size: 15px; }
+    .badge { display: inline-block; background: #fefcbf; color: #744210; font-weight: 600; padding: 4px 10px; border-radius: 6px; font-size: 13px; margin-bottom: 16px; }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #718096; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">Effective Date: December 25, 2026</div>
+    <h1>Privacy Policy for LedgerCore Enterprise ERP</h1>
+    <p><strong>Developer / Creator:</strong> Waleed Khan Bazai<br />
+       <strong>Application Package:</strong> <code>org.ledgercore.enterprise</code><br />
+       <strong>Contact Email:</strong> waleedkhan.ledgercore@gmail.com</p>
+
+    <h2>1. Overview &amp; Offline-First Architecture</h2>
+    <p><strong>LedgerCore Enterprise ERP</strong> ("the App") is built as an offline-first business accounting, digital Khata, payroll, and Pakistan tax calculation utility. By default, all financial vouchers, customer/supplier Khata records, inventory items, and tax calculations are stored locally in an SQLite database on your own Android device.</p>
+
+    <h2>2. Information We Collect &amp; How It Is Used</h2>
+    <ul>
+      <li><strong>Business &amp; Ledger Records (Local Storage):</strong> Entries you create (vouchers, invoices, payroll, Khata balances, and tax calculations) remain strictly on your device unless you explicitly initiate a backup, export, or cloud sync.</li>
+      <li><strong>Device Identifier for Pro Licensing:</strong> To prevent unauthorized redistribution and verify Pro Edition activation keys, the App generates a one-way cryptographic SHA-256 hash (<code>LC-XXXXXXXXXX</code>) derived from your device's Android ID. This hash cannot be reversed to identify you personally and is never sold or shared with third-party advertisers.</li>
+      <li><strong>Optional User-Configured Cloud Sync:</strong> If you voluntarily enter your own HTTPS cloud endpoint (such as a private Firebase Realtime Database URL) in Settings and tap <em>Encrypted Cloud Push</em>, your encrypted backup (<code>.lcvault</code>) is transmitted over HTTPS solely to the server URL you configured.</li>
+      <li><strong>External Government Portals &amp; Search:</strong> When you tap official verification links (such as FBR ATL, Provincial Excise portals, Google Search, or WhatsApp sharing), the App opens your device's web browser or WhatsApp client.</li>
+    </ul>
+
+    <h2>3. App Permissions Explained</h2>
+    <ul>
+      <li><strong>INTERNET &amp; ACCESS_NETWORK_STATE:</strong> Used only when you initiate optional HTTPS Cloud Sync, check online tax rate updates, perform a Google Search, or open official government verification websites.</li>
+      <li><strong>READ_EXTERNAL_STORAGE / WRITE_EXTERNAL_STORAGE:</strong> Used solely when you tap <em>Save PDF</em> or <em>Save Encrypted Vault</em> to export your financial reports (<code>.pdf</code>, <code>.csv</code>, <code>.db</code>, <code>.lcvault</code>) into your device's <code>Downloads</code> folder.</li>
+    </ul>
+
+    <h2>4. Data Security &amp; Encryption</h2>
+    <p>The App includes an optional 4-digit SHA-256 PIN lock, tamper-evident SHA-256 audit logging, and PBKDF2-SHA512 encrypted vault exports (<code>.lcvault</code>) to protect your business records.</p>
+
+    <h2>5. Third-Party Services &amp; Government Disclaimer</h2>
+    <p><strong>Disclaimer:</strong> LedgerCore Enterprise ERP is an independent business software tool developed by Waleed Khan Bazai and is <strong>not affiliated with, endorsed by, or representing</strong> the Federal Board of Revenue (FBR), Balochistan Revenue Authority (BRA), or any government agency. Tax rates are provided for estimation and bookkeeping convenience; users should verify official tax filings on <a href="https://fbr.gov.pk" target="_blank" rel="noopener">fbr.gov.pk</a>.</p>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>Because your ledger database is stored locally on your device, you have full control over your data. You can edit or delete any individual entry inside the App at any time, or permanently erase all local App data by clearing the App's storage or uninstalling it from your device.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>This application is intended for business owners, accountants, and adult taxpayers and does not knowingly collect personal information from children under the age of 13.</p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect new features or regulatory requirements. Updates will be posted on this page with a revised effective date.</p>
+
+    <footer>
+      &copy; 2026 LedgerCore Enterprise ERP — Created by Waleed Khan Bazai. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
